@@ -15,5 +15,5 @@ jobs:
         run: make
       - name: Run tests
         run: |
-          gcc -o test tests.c utils.c
+          gcc -o test test.c utils.c
           ./test
